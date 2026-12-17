@@ -1,0 +1,645 @@
+
+===== run started 2026-12-01 04:27 UTC =====
+Database: local leads.db is up to date with the state file
+Re-queued 1 channels left unfinished by an interrupted run.
+Deleted 18549 stored records older than 30 days.
+Niches: gaming, finance, tech, true_crime_mystery, education, self_improvement, fitness, food, travel, outdoors, cars, diy_home, creative, entertainment, sports, podcasts, beauty_fashion, pets
+Quota day 2026-11-30: already used 0/98 searches and 0/9800 units. This run may use 98 searches, 9800 units.
+
+Searching (98 searches)...
+  search   1: 'makeup tutorial' (medium, newest) -> 30/50 new | 30 new so far
+  search   2: 'makeup tutorial' (long, newest) -> 17/47 new | 47 new so far
+  search   3: 'skincare routine' (medium, newest) -> 36/49 new | 83 new so far
+  search   4: 'skincare routine' (long, newest) -> 12/31 new | 95 new so far
+  search   5: 'fashion haul' (medium, newest) -> 9/43 new | 104 new so far
+  search   6: 'fashion haul' (long, newest) -> 8/43 new | 112 new so far
+  search   7: 'hair tutorial' (medium, newest) -> 22/50 new | 134 new so far
+  search   8: 'hair tutorial' (long, newest) -> 9/43 new | 143 new so far
+  search   9: 'dog training' (medium, newest) -> 10/32 new | 153 new so far
+  search  10: 'dog training' (long, newest) -> 9/42 new | 162 new so far
+  search  11: 'cat vlog' (medium, newest) -> 15/49 new | 177 new so far
+  search  12: 'cat vlog' (long, newest) -> 2/41 new | 179 new so far
+  search  13: 'aquarium' (medium, newest) -> 14/47 new | 193 new so far
+  search  14: 'aquarium' (long, newest) -> 14/49 new | 207 new so far
+  search  15: 'reptiles' (medium, newest) -> 15/49 new | 222 new so far
+  search  16: 'reptiles' (long, newest) -> 9/46 new | 231 new so far
+  search  17: 'minecraft' (medium, before 2026-11-03) -> 19/48 new | 250 new so far
+  search  18: 'roblox' (medium, before 2026-11-02) -> 11/49 new | 261 new so far
+  search  19: 'fortnite' (medium, before 2026-11-01) -> 13/49 new | 274 new so far
+  search  20: 'gaming commentary' (medium, before 2026-09-19) -> 1/4 new | 275 new so far | walk finished
+  search  21: 'indie game review' (medium, before 2026-10-25) -> 11/42 new | 286 new so far
+  search  22: 'call of duty' (medium, before 2026-11-02) -> 12/35 new | 298 new so far
+  search  23: 'valorant' (medium, before 2026-11-01) -> 11/45 new | 309 new so far
+  search  24: 'gta' (medium, before 2026-11-01) -> 3/44 new | 312 new so far
+  search  25: 'pokemon' (medium, before 2026-11-02) -> 15/49 new | 327 new so far
+  search  26: 'horror game' (medium, before 2026-11-03) -> 14/49 new | 341 new so far
+  search  27: 'personal finance' (medium, before 2026-11-03) -> 7/50 new | 348 new so far
+  search  28: 'personal finance' (long, before 2026-11-01) -> 15/42 new | 363 new so far
+  search  29: 'investing for beginners' (long, before 2026-10-27) -> 7/47 new | 370 new so far
+  search  30: 'side hustle' (medium, before 2026-11-03) -> 5/48 new | 375 new so far
+  search  31: 'side hustle' (long, before 2026-11-02) -> 24/50 new | 399 new so far
+  search  32: 'make money online' (medium, before 2026-11-03) -> 10/48 new | 409 new so far
+  search  33: 'small business tips' (medium, before 2026-11-02) -> 11/40 new | 420 new so far
+  search  34: 'crypto' (medium, before 2026-11-03) -> 15/44 new | 435 new so far
+  search  35: 'tech review' (medium, before 2026-10-31) -> 21/44 new | 456 new so far
+  search  36: 'pc build' (medium, before 2026-11-03) -> 12/42 new | 468 new so far
+  search  37: 'pc build' (long, before 2026-11-02) -> 15/41 new | 483 new so far
+  search  38: 'ai tools' (long, before 2026-11-03) -> 9/46 new | 492 new so far
+  search  39: 'productivity apps' (medium, before 2026-10-26) -> 19/48 new | 511 new so far
+  search  40: 'true crime' (medium, before 2026-11-04) -> 12/47 new | 523 new so far
+  search  41: 'true crime' (long, before 2026-10-31) -> 14/44 new | 537 new so far
+  search  42: 'horror stories' (medium, before 2026-11-01) -> 15/50 new | 552 new so far
+  search  43: 'unsolved mysteries' (medium, before 2026-11-03) -> 3/48 new | 555 new so far
+  search  44: 'paranormal' (medium, before 2026-11-01) -> 13/44 new | 568 new so far
+  search  45: 'history documentary' (medium, before 2026-11-04) -> 8/50 new | 576 new so far
+  search  46: 'science explained' (medium, before 2026-11-03) -> 0/49 new | 576 new so far
+  search  47: 'language learning' (medium, before 2026-11-03) -> 7/40 new | 583 new so far
+  search  48: 'language learning' (long, before 2026-11-03) -> 6/47 new | 589 new so far
+  search  49: 'geography facts' (medium, before 2026-11-02) -> 16/41 new | 605 new so far
+  search  50: 'psychology' (long, before 2026-11-03) -> 13/49 new | 618 new so far
+  search  51: 'self improvement' (medium, before 2026-11-03) -> 4/49 new | 622 new so far
+  search  52: 'motivation' (long, before 2026-11-02) -> 9/40 new | 631 new so far
+  search  53: 'study with me' (medium, before 2026-11-04) -> 1/49 new | 632 new so far
+  search  54: 'minimalism' (medium, before 2026-11-01) -> 23/46 new | 655 new so far
+  search  55: 'fitness workout' (medium, before 2026-11-03) -> 8/46 new | 663 new so far
+  search  56: 'weight loss journey' (medium, before 2026-11-04) -> 5/49 new | 668 new so far
+  search  57: 'cooking recipes' (medium, before 2026-11-02) -> 12/46 new | 680 new so far
+  search  58: 'baking' (long, before 2026-11-02) -> 7/48 new | 687 new so far
+  search  59: 'bbq' (medium, before 2026-11-04) -> 4/50 new | 691 new so far
+  search  60: 'food review' (medium, before 2026-11-03) -> 1/48 new | 692 new so far
+  search  61: 'budget travel' (medium, before 2026-11-04) -> 4/49 new | 696 new so far
+  search  62: 'travel vlog' (medium, before 2026-11-05) -> 10/50 new | 706 new so far
+  search  63: 'travel vlog' (long, before 2026-11-03) -> 7/45 new | 713 new so far
+  search  64: 'van life' (medium, before 2026-11-03) -> 4/46 new | 717 new so far
+  search  65: 'camping' (medium, before 2026-11-04) -> 9/48 new | 726 new so far
+  search  66: 'hunting' (medium, before 2026-11-03) -> 7/47 new | 733 new so far
+  search  67: 'car review' (medium, before 2026-11-02) -> 8/46 new | 741 new so far
+  search  68: 'car restoration' (medium, before 2026-11-04) -> 2/44 new | 743 new so far
+  search  69: 'car restoration' (long, before 2026-11-03) -> 7/40 new | 750 new so far
+  search  70: 'car detailing' (medium, before 2026-11-02) -> 3/47 new | 753 new so far
+  search  71: 'diy home renovation' (medium, before 2026-10-25) -> 1/46 new | 754 new so far
+  search  72: 'woodworking' (medium, before 2026-11-03) -> 9/44 new | 763 new so far
+  search  73: 'tiny house' (medium, before 2026-11-04) -> 3/45 new | 766 new so far
+  search  74: 'drawing tutorial' (medium, before 2026-11-04) -> 11/39 new | 777 new so far
+  search  75: 'drawing tutorial' (long, before 2026-11-04) -> 6/45 new | 783 new so far
+  search  76: 'music production' (medium, before 2026-11-04) -> 5/45 new | 788 new so far
+  search  77: 'photography tips' (medium, before 2026-11-01) -> 6/50 new | 794 new so far
+  search  78: 'video editing tutorial' (medium, before 2026-11-03) -> 9/49 new | 803 new so far
+  search  79: 'anime review' (medium, before 2026-11-03) -> 0/37 new | 803 new so far
+  search  80: 'commentary drama' (medium, before 2026-10-14) -> 0/19 new | 803 new so far | walk finished
+  search  81: 'reaction video' (medium, before 2026-11-02) -> 16/48 new | 819 new so far
+  search  82: 'reaction video' (long, before 2026-11-03) -> 8/46 new | 827 new so far
+  search  83: 'comedy sketch' (medium, before 2026-10-29) -> 2/43 new | 829 new so far
+  search  84: 'comedy sketch' (long, before 2026-10-30) -> 0/32 new | 829 new so far
+  search  85: 'nba analysis' (medium, before 2026-11-02) -> 1/34 new | 830 new so far
+  search  86: 'golf tips' (medium, before 2026-10-30) -> 2/44 new | 832 new so far
+  search  87: 'minecraft' (long, before 2026-11-02) -> 11/46 new | 843 new so far
+  search  88: 'investing for beginners' (medium, before 2026-11-03) -> 18/48 new | 861 new so far
+  search  89: 'ai tools' (medium, before 2026-11-04) -> 9/49 new | 870 new so far
+  search  90: 'self improvement' (long, before 2026-11-03) -> 5/45 new | 875 new so far
+  search  91: 'bodybuilding' (medium, before 2026-11-03) -> 11/48 new | 886 new so far
+  search  92: 'bbq' (long, before 2026-11-04) -> 4/48 new | 890 new so far
+  search  93: 'hiking' (medium, before 2026-11-04) -> 6/45 new | 896 new so far
+  search  94: 'gardening' (medium, before 2026-11-03) -> 4/41 new | 900 new so far
+  search  95: 'video editing tutorial' (long, before 2026-11-03) -> 2/48 new | 902 new so far
+  search  96: 'movie review' (medium, before 2026-11-05) -> 11/41 new | 913 new so far
+  search  97: 'real estate investing' (long, before 2026-11-03) -> 27/49 new | 940 new so far
+  search  98: 'geography facts' (long, before 2026-11-01) -> 10/41 new | 950 new so far
+  search stopped: today's search budget is used up
+  950 of 4372 channels in the results were new (21%)
+  950 new channels queued
+
+Checking 966 channels...
+  50/966 checked | qualified 7 | leads 3 | API units 45
+  100/966 checked | qualified 16 | leads 4 | API units 112
+  150/966 checked | qualified 36 | leads 18 | API units 181
+  200/966 checked | qualified 48 | leads 22 | API units 260
+  250/966 checked | qualified 63 | leads 22 | API units 363
+  300/966 checked | qualified 73 | leads 23 | API units 426
+  350/966 checked | qualified 84 | leads 24 | API units 481
+  400/966 checked | qualified 93 | leads 25 | API units 516
+  450/966 checked | qualified 103 | leads 26 | API units 573
+  500/966 checked | qualified 114 | leads 28 | API units 620
+  550/966 checked | qualified 125 | leads 30 | API units 667
+  600/966 checked | qualified 131 | leads 30 | API units 712
+  650/966 checked | qualified 145 | leads 32 | API units 799
+  700/966 checked | qualified 159 | leads 34 | API units 860
+  750/966 checked | qualified 170 | leads 38 | API units 915
+  800/966 checked | qualified 184 | leads 41 | API units 998
+  850/966 checked | qualified 195 | leads 45 | API units 1061
+  900/966 checked | qualified 202 | leads 45 | API units 1100
+  950/966 checked | qualified 215 | leads 46 | API units 1197
+  966/966 checked | qualified 220 | leads 46 | API units 1236
+
+Visiting 33 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [1236/9800 units used]
+  231 new channels from 30 creators
+
+Checking 231 channels...
+  50/231 checked | qualified 3 | leads 55 | API units 1357
+  100/231 checked | qualified 3 | leads 55 | API units 1378
+  150/231 checked | qualified 4 | leads 55 | API units 1387
+  200/231 checked | qualified 5 | leads 55 | API units 1394
+  231/231 checked | qualified 6 | leads 55 | API units 1401
+
+Visiting 1 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [1401/9800 units used]
+  456 new channels from 30 creators
+
+Checking 456 channels...
+  50/456 checked | qualified 0 | leads 55 | API units 1494
+  100/456 checked | qualified 3 | leads 55 | API units 1517
+  150/456 checked | qualified 11 | leads 55 | API units 1580
+  200/456 checked | qualified 21 | leads 55 | API units 1663
+  250/456 checked | qualified 28 | leads 55 | API units 1714
+  300/456 checked | qualified 36 | leads 55 | API units 1779
+  350/456 checked | qualified 47 | leads 55 | API units 1874
+  400/456 checked | qualified 57 | leads 55 | API units 1961
+  450/456 checked | qualified 63 | leads 55 | API units 2018
+  456/456 checked | qualified 63 | leads 55 | API units 2019
+
+Visiting 19 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [2019/9800 units used]
+  570 new channels from 30 creators
+
+Checking 570 channels...
+  50/570 checked | qualified 11 | leads 55 | API units 2186
+  100/570 checked | qualified 14 | leads 55 | API units 2203
+  150/570 checked | qualified 15 | leads 55 | API units 2224
+  200/570 checked | qualified 20 | leads 57 | API units 2281
+  250/570 checked | qualified 24 | leads 60 | API units 2306
+  300/570 checked | qualified 24 | leads 60 | API units 2307
+  350/570 checked | qualified 29 | leads 64 | API units 2344
+  400/570 checked | qualified 39 | leads 65 | API units 2415
+  450/570 checked | qualified 47 | leads 67 | API units 2480
+  500/570 checked | qualified 49 | leads 68 | API units 2503
+  550/570 checked | qualified 54 | leads 69 | API units 2546
+  570/570 checked | qualified 54 | leads 69 | API units 2547
+
+Visiting 11 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [2547/9800 units used]
+  340 new channels from 30 creators
+
+Checking 340 channels...
+  50/340 checked | qualified 5 | leads 74 | API units 2678
+  100/340 checked | qualified 8 | leads 75 | API units 2713
+  150/340 checked | qualified 9 | leads 76 | API units 2718
+  200/340 checked | qualified 11 | leads 76 | API units 2739
+  250/340 checked | qualified 11 | leads 76 | API units 2742
+  300/340 checked | qualified 12 | leads 76 | API units 2751
+  340/340 checked | qualified 13 | leads 76 | API units 2760
+
+Visiting 1 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [2760/9800 units used]
+  670 new channels from 30 creators
+
+Checking 670 channels...
+  50/670 checked | qualified 6 | leads 77 | API units 2913
+  100/670 checked | qualified 8 | leads 77 | API units 2926
+  150/670 checked | qualified 8 | leads 77 | API units 2927
+  200/670 checked | qualified 8 | leads 77 | API units 2928
+  250/670 checked | qualified 8 | leads 77 | API units 2935
+  300/670 checked | qualified 8 | leads 77 | API units 2936
+  350/670 checked | qualified 12 | leads 78 | API units 2973
+  400/670 checked | qualified 12 | leads 78 | API units 2978
+  450/670 checked | qualified 12 | leads 78 | API units 2983
+  500/670 checked | qualified 13 | leads 78 | API units 2996
+  550/670 checked | qualified 14 | leads 78 | API units 3003
+  600/670 checked | qualified 16 | leads 78 | API units 3022
+  650/670 checked | qualified 22 | leads 78 | API units 3077
+  670/670 checked | qualified 25 | leads 79 | API units 3098
+
+Visiting 7 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [3098/9800 units used]
+  812 new channels from 30 creators
+
+Checking 812 channels...
+  50/812 checked | qualified 0 | leads 83 | API units 3189
+  100/812 checked | qualified 0 | leads 83 | API units 3198
+  150/812 checked | qualified 2 | leads 84 | API units 3221
+  200/812 checked | qualified 10 | leads 88 | API units 3280
+  250/812 checked | qualified 11 | leads 88 | API units 3293
+  300/812 checked | qualified 11 | leads 88 | API units 3296
+  350/812 checked | qualified 12 | leads 88 | API units 3307
+  400/812 checked | qualified 15 | leads 90 | API units 3326
+  450/812 checked | qualified 26 | leads 93 | API units 3417
+  500/812 checked | qualified 30 | leads 93 | API units 3448
+  550/812 checked | qualified 31 | leads 93 | API units 3463
+  600/812 checked | qualified 31 | leads 93 | API units 3474
+  650/812 checked | qualified 31 | leads 93 | API units 3481
+  700/812 checked | qualified 32 | leads 93 | API units 3508
+  750/812 checked | qualified 34 | leads 94 | API units 3527
+  800/812 checked | qualified 35 | leads 95 | API units 3534
+  812/812 checked | qualified 35 | leads 95 | API units 3535
+
+Visiting 5 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [3535/9800 units used]
+  460 new channels from 30 creators
+
+Checking 460 channels...
+  50/460 checked | qualified 3 | leads 98 | API units 3650
+  100/460 checked | qualified 3 | leads 98 | API units 3657
+  150/460 checked | qualified 6 | leads 99 | API units 3674
+  200/460 checked | qualified 6 | leads 99 | API units 3677
+  250/460 checked | qualified 9 | leads 100 | API units 3696
+  300/460 checked | qualified 14 | leads 100 | API units 3741
+  350/460 checked | qualified 16 | leads 101 | API units 3750
+  400/460 checked | qualified 17 | leads 101 | API units 3759
+  450/460 checked | qualified 17 | leads 101 | API units 3760
+  460/460 checked | qualified 18 | leads 101 | API units 3771
+
+Visiting 2 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [3771/9800 units used]
+  1178 new channels from 30 creators
+
+Checking 1178 channels...
+  50/1178 checked | qualified 2 | leads 101 | API units 3896
+  100/1178 checked | qualified 2 | leads 101 | API units 3897
+  150/1178 checked | qualified 2 | leads 101 | API units 3904
+  200/1178 checked | qualified 2 | leads 101 | API units 3907
+  250/1178 checked | qualified 2 | leads 101 | API units 3908
+  300/1178 checked | qualified 2 | leads 101 | API units 3911
+  350/1178 checked | qualified 2 | leads 101 | API units 3912
+  400/1178 checked | qualified 2 | leads 101 | API units 3915
+  450/1178 checked | qualified 4 | leads 101 | API units 3932
+  500/1178 checked | qualified 4 | leads 101 | API units 3933
+  550/1178 checked | qualified 4 | leads 101 | API units 3938
+  600/1178 checked | qualified 4 | leads 101 | API units 3939
+  650/1178 checked | qualified 5 | leads 101 | API units 3950
+  700/1178 checked | qualified 6 | leads 101 | API units 3959
+  750/1178 checked | qualified 7 | leads 101 | API units 3970
+  800/1178 checked | qualified 7 | leads 101 | API units 3971
+  850/1178 checked | qualified 11 | leads 101 | API units 4006
+  900/1178 checked | qualified 11 | leads 101 | API units 4013
+  950/1178 checked | qualified 11 | leads 101 | API units 4016
+  1000/1178 checked | qualified 11 | leads 101 | API units 4017
+  1050/1178 checked | qualified 11 | leads 101 | API units 4018
+  1100/1178 checked | qualified 14 | leads 101 | API units 4049
+  1150/1178 checked | qualified 15 | leads 102 | API units 4054
+  1178/1178 checked | qualified 15 | leads 102 | API units 4057
+
+Visiting 1 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [4057/9800 units used]
+  648 new channels from 30 creators
+
+Checking 648 channels...
+  50/648 checked | qualified 0 | leads 102 | API units 4148
+  100/648 checked | qualified 0 | leads 102 | API units 4149
+  150/648 checked | qualified 1 | leads 102 | API units 4168
+  200/648 checked | qualified 1 | leads 102 | API units 4169
+  250/648 checked | qualified 1 | leads 102 | API units 4172
+  300/648 checked | qualified 1 | leads 102 | API units 4173
+  350/648 checked | qualified 1 | leads 102 | API units 4174
+  400/648 checked | qualified 1 | leads 102 | API units 4175
+  450/648 checked | qualified 9 | leads 106 | API units 4244
+  500/648 checked | qualified 12 | leads 107 | API units 4269
+  550/648 checked | qualified 17 | leads 108 | API units 4318
+  600/648 checked | qualified 17 | leads 108 | API units 4319
+  648/648 checked | qualified 18 | leads 108 | API units 4334
+
+Visiting 3 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [4334/9800 units used]
+  532 new channels from 30 creators
+
+Checking 532 channels...
+  50/532 checked | qualified 0 | leads 110 | API units 4427
+  100/532 checked | qualified 2 | leads 111 | API units 4448
+  150/532 checked | qualified 4 | leads 112 | API units 4489
+  200/532 checked | qualified 7 | leads 114 | API units 4530
+  250/532 checked | qualified 7 | leads 114 | API units 4531
+  300/532 checked | qualified 7 | leads 114 | API units 4532
+  350/532 checked | qualified 7 | leads 114 | API units 4533
+  400/532 checked | qualified 7 | leads 114 | API units 4534
+  450/532 checked | qualified 7 | leads 114 | API units 4537
+  500/532 checked | qualified 7 | leads 114 | API units 4546
+  532/532 checked | qualified 15 | leads 114 | API units 4605
+
+Visiting 4 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [4605/9800 units used]
+  438 new channels from 30 creators
+
+Checking 438 channels...
+  50/438 checked | qualified 8 | leads 119 | API units 4770
+  100/438 checked | qualified 12 | leads 119 | API units 4815
+  150/438 checked | qualified 21 | leads 121 | API units 4890
+  200/438 checked | qualified 22 | leads 121 | API units 4899
+  250/438 checked | qualified 22 | leads 121 | API units 4902
+  300/438 checked | qualified 39 | leads 122 | API units 4975
+  350/438 checked | qualified 44 | leads 124 | API units 4994
+  400/438 checked | qualified 44 | leads 124 | API units 4995
+  438/438 checked | qualified 45 | leads 124 | API units 5008
+
+Visiting 9 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [5008/9800 units used]
+  469 new channels from 30 creators
+
+Checking 469 channels...
+  50/469 checked | qualified 0 | leads 128 | API units 5105
+  100/469 checked | qualified 7 | leads 130 | API units 5170
+  150/469 checked | qualified 7 | leads 130 | API units 5171
+  200/469 checked | qualified 7 | leads 130 | API units 5176
+  250/469 checked | qualified 17 | leads 133 | API units 5243
+  300/469 checked | qualified 17 | leads 133 | API units 5244
+  350/469 checked | qualified 17 | leads 133 | API units 5245
+  400/469 checked | qualified 17 | leads 133 | API units 5248
+  450/469 checked | qualified 17 | leads 133 | API units 5249
+  469/469 checked | qualified 17 | leads 133 | API units 5252
+
+Visiting 9 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [5252/9800 units used]
+  580 new channels from 30 creators
+
+Checking 580 channels...
+  50/580 checked | qualified 2 | leads 139 | API units 5347
+  100/580 checked | qualified 5 | leads 139 | API units 5374
+  150/580 checked | qualified 13 | leads 141 | API units 5445
+  200/580 checked | qualified 19 | leads 142 | API units 5494
+  250/580 checked | qualified 19 | leads 142 | API units 5501
+  300/580 checked | qualified 19 | leads 142 | API units 5508
+  350/580 checked | qualified 22 | leads 142 | API units 5527
+  400/580 checked | qualified 22 | leads 142 | API units 5530
+  450/580 checked | qualified 22 | leads 142 | API units 5543
+  500/580 checked | qualified 24 | leads 142 | API units 5568
+  550/580 checked | qualified 24 | leads 142 | API units 5573
+  580/580 checked | qualified 24 | leads 142 | API units 5574
+
+Visiting 9 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [5574/9800 units used]
+  300 new channels from 30 creators
+
+Checking 300 channels...
+  50/300 checked | qualified 1 | leads 143 | API units 5691
+  100/300 checked | qualified 5 | leads 144 | API units 5724
+  150/300 checked | qualified 5 | leads 144 | API units 5725
+  200/300 checked | qualified 8 | leads 146 | API units 5744
+  250/300 checked | qualified 22 | leads 146 | API units 5839
+  300/300 checked | qualified 22 | leads 146 | API units 5842
+
+Visiting 4 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [5842/9800 units used]
+  691 new channels from 30 creators
+
+Checking 691 channels...
+  50/691 checked | qualified 0 | leads 149 | API units 5935
+  100/691 checked | qualified 1 | leads 150 | API units 5938
+  150/691 checked | qualified 1 | leads 150 | API units 5941
+  200/691 checked | qualified 3 | leads 150 | API units 5962
+  250/691 checked | qualified 4 | leads 151 | API units 5975
+  300/691 checked | qualified 4 | leads 151 | API units 5976
+  350/691 checked | qualified 4 | leads 151 | API units 5977
+  400/691 checked | qualified 4 | leads 151 | API units 5978
+  450/691 checked | qualified 4 | leads 151 | API units 5985
+  500/691 checked | qualified 6 | leads 151 | API units 5994
+  550/691 checked | qualified 6 | leads 151 | API units 5997
+  600/691 checked | qualified 6 | leads 151 | API units 5998
+  650/691 checked | qualified 6 | leads 151 | API units 5999
+  691/691 checked | qualified 7 | leads 151 | API units 6008
+
+Visiting 3 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [6008/9800 units used]
+  626 new channels from 30 creators
+
+Checking 626 channels...
+  50/626 checked | qualified 0 | leads 154 | API units 6103
+  100/626 checked | qualified 2 | leads 155 | API units 6122
+  150/626 checked | qualified 2 | leads 155 | API units 6125
+  200/626 checked | qualified 2 | leads 155 | API units 6126
+  250/626 checked | qualified 2 | leads 155 | API units 6131
+  300/626 checked | qualified 4 | leads 156 | API units 6140
+  350/626 checked | qualified 4 | leads 156 | API units 6141
+  400/626 checked | qualified 4 | leads 156 | API units 6144
+  450/626 checked | qualified 4 | leads 156 | API units 6145
+  500/626 checked | qualified 4 | leads 156 | API units 6146
+  550/626 checked | qualified 4 | leads 156 | API units 6147
+  600/626 checked | qualified 12 | leads 156 | API units 6210
+  626/626 checked | qualified 16 | leads 156 | API units 6243
+
+Visiting 1 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [6243/9800 units used]
+  165 new channels from 30 creators
+
+Checking 165 channels...
+  50/165 checked | qualified 1 | leads 156 | API units 6358
+  100/165 checked | qualified 2 | leads 156 | API units 6367
+  150/165 checked | qualified 4 | leads 156 | API units 6388
+  165/165 checked | qualified 4 | leads 156 | API units 6389
+
+Visiting 1 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [6389/9800 units used]
+  248 new channels from 30 creators
+
+Checking 248 channels...
+  50/248 checked | qualified 1 | leads 157 | API units 6490
+  100/248 checked | qualified 1 | leads 157 | API units 6493
+  150/248 checked | qualified 1 | leads 157 | API units 6496
+  200/248 checked | qualified 2 | leads 157 | API units 6505
+  248/248 checked | qualified 2 | leads 157 | API units 6508
+
+Visiting 1 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [6508/9800 units used]
+  469 new channels from 30 creators
+
+Checking 469 channels...
+  50/469 checked | qualified 2 | leads 158 | API units 6649
+  100/469 checked | qualified 2 | leads 158 | API units 6650
+  150/469 checked | qualified 2 | leads 158 | API units 6653
+  200/469 checked | qualified 5 | leads 158 | API units 6670
+  250/469 checked | qualified 5 | leads 158 | API units 6671
+  300/469 checked | qualified 5 | leads 158 | API units 6672
+  350/469 checked | qualified 10 | leads 159 | API units 6699
+  400/469 checked | qualified 14 | leads 160 | API units 6726
+  450/469 checked | qualified 14 | leads 160 | API units 6727
+  469/469 checked | qualified 15 | leads 160 | API units 6736
+
+Visiting 3 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [6736/9800 units used]
+  588 new channels from 30 creators
+
+Checking 588 channels...
+  50/588 checked | qualified 0 | leads 161 | API units 6827
+  100/588 checked | qualified 3 | leads 162 | API units 6856
+  150/588 checked | qualified 10 | leads 165 | API units 6925
+  200/588 checked | qualified 12 | leads 165 | API units 6944
+  250/588 checked | qualified 16 | leads 165 | API units 6997
+  300/588 checked | qualified 20 | leads 165 | API units 7046
+  350/588 checked | qualified 21 | leads 166 | API units 7055
+  400/588 checked | qualified 24 | leads 167 | API units 7090
+  450/588 checked | qualified 26 | leads 168 | API units 7103
+  500/588 checked | qualified 26 | leads 168 | API units 7104
+  550/588 checked | qualified 30 | leads 170 | API units 7169
+  588/588 checked | qualified 32 | leads 170 | API units 7194
+
+Visiting 8 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [7194/9800 units used]
+  661 new channels from 30 creators
+
+Checking 661 channels...
+  50/661 checked | qualified 3 | leads 174 | API units 7313
+  100/661 checked | qualified 3 | leads 174 | API units 7316
+  150/661 checked | qualified 3 | leads 174 | API units 7317
+  200/661 checked | qualified 3 | leads 174 | API units 7318
+  250/661 checked | qualified 4 | leads 174 | API units 7333
+  300/661 checked | qualified 11 | leads 176 | API units 7398
+  350/661 checked | qualified 16 | leads 177 | API units 7465
+  400/661 checked | qualified 17 | leads 177 | API units 7474
+  450/661 checked | qualified 17 | leads 177 | API units 7475
+  500/661 checked | qualified 21 | leads 178 | API units 7518
+  550/661 checked | qualified 24 | leads 180 | API units 7537
+  600/661 checked | qualified 24 | leads 180 | API units 7538
+  650/661 checked | qualified 27 | leads 180 | API units 7569
+  661/661 checked | qualified 28 | leads 181 | API units 7576
+
+Visiting 9 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [7576/9800 units used]
+  542 new channels from 30 creators
+
+Checking 542 channels...
+  50/542 checked | qualified 0 | leads 185 | API units 7669
+  100/542 checked | qualified 0 | leads 185 | API units 7670
+  150/542 checked | qualified 2 | leads 186 | API units 7681
+  200/542 checked | qualified 2 | leads 186 | API units 7682
+  250/542 checked | qualified 2 | leads 186 | API units 7685
+  300/542 checked | qualified 2 | leads 186 | API units 7690
+  350/542 checked | qualified 2 | leads 186 | API units 7717
+  400/542 checked | qualified 3 | leads 186 | API units 7732
+  450/542 checked | qualified 3 | leads 186 | API units 7741
+  500/542 checked | qualified 6 | leads 189 | API units 7764
+  542/542 checked | qualified 11 | leads 191 | API units 7795
+
+Visiting 3 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [7795/9800 units used]
+  670 new channels from 30 creators
+
+Checking 670 channels...
+  50/670 checked | qualified 3 | leads 193 | API units 7910
+  100/670 checked | qualified 3 | leads 193 | API units 7913
+  150/670 checked | qualified 19 | leads 198 | API units 8014
+  200/670 checked | qualified 23 | leads 199 | API units 8049
+  250/670 checked | qualified 27 | leads 201 | API units 8086
+  300/670 checked | qualified 27 | leads 201 | API units 8087
+  350/670 checked | qualified 27 | leads 201 | API units 8090
+  400/670 checked | qualified 27 | leads 201 | API units 8093
+  450/670 checked | qualified 27 | leads 201 | API units 8096
+  500/670 checked | qualified 27 | leads 201 | API units 8097
+  550/670 checked | qualified 27 | leads 201 | API units 8098
+  600/670 checked | qualified 27 | leads 201 | API units 8099
+  650/670 checked | qualified 27 | leads 201 | API units 8100
+  670/670 checked | qualified 27 | leads 201 | API units 8101
+
+Visiting 4 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [8101/9800 units used]
+  811 new channels from 30 creators
+
+Checking 811 channels...
+  50/811 checked | qualified 0 | leads 204 | API units 8194
+  100/811 checked | qualified 4 | leads 206 | API units 8229
+  150/811 checked | qualified 11 | leads 207 | API units 8288
+  200/811 checked | qualified 12 | leads 207 | API units 8305
+  250/811 checked | qualified 13 | leads 208 | API units 8308
+  300/811 checked | qualified 13 | leads 208 | API units 8309
+  350/811 checked | qualified 15 | leads 208 | API units 8338
+  400/811 checked | qualified 17 | leads 208 | API units 8381
+  450/811 checked | qualified 17 | leads 208 | API units 8382
+  500/811 checked | qualified 17 | leads 208 | API units 8383
+  550/811 checked | qualified 18 | leads 209 | API units 8386
+  600/811 checked | qualified 19 | leads 209 | API units 8399
+  650/811 checked | qualified 20 | leads 209 | API units 8410
+  700/811 checked | qualified 21 | leads 209 | API units 8437
+  750/811 checked | qualified 21 | leads 209 | API units 8438
+  800/811 checked | qualified 23 | leads 210 | API units 8451
+  811/811 checked | qualified 23 | leads 210 | API units 8452
+
+Visiting 7 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [8452/9800 units used]
+  444 new channels from 30 creators
+
+Checking 444 channels...
+  50/444 checked | qualified 7 | leads 218 | API units 8579
+  100/444 checked | qualified 9 | leads 218 | API units 8610
+  150/444 checked | qualified 9 | leads 218 | API units 8611
+  200/444 checked | qualified 9 | leads 218 | API units 8616
+  250/444 checked | qualified 14 | leads 218 | API units 8657
+  300/444 checked | qualified 21 | leads 221 | API units 8696
+  350/444 checked | qualified 21 | leads 221 | API units 8699
+  400/444 checked | qualified 34 | leads 221 | API units 8810
+  444/444 checked | qualified 40 | leads 222 | API units 8853
+
+Visiting 3 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [8853/9800 units used]
+  754 new channels from 30 creators
+
+Checking 754 channels...
+  50/754 checked | qualified 7 | leads 224 | API units 8976
+  100/754 checked | qualified 9 | leads 224 | API units 8999
+  150/754 checked | qualified 15 | leads 227 | API units 9040
+  200/754 checked | qualified 22 | leads 227 | API units 9101
+  250/754 checked | qualified 29 | leads 228 | API units 9152
+  300/754 checked | qualified 30 | leads 228 | API units 9161
+  350/754 checked | qualified 30 | leads 228 | API units 9162
+  400/754 checked | qualified 30 | leads 228 | API units 9163
+  450/754 checked | qualified 33 | leads 229 | API units 9190
+  500/754 checked | qualified 33 | leads 229 | API units 9191
+  550/754 checked | qualified 33 | leads 229 | API units 9194
+  600/754 checked | qualified 33 | leads 229 | API units 9195
+  650/754 checked | qualified 36 | leads 231 | API units 9208
+  700/754 checked | qualified 36 | leads 231 | API units 9223
+  750/754 checked | qualified 36 | leads 231 | API units 9226
+  754/754 checked | qualified 38 | leads 231 | API units 9239
+
+Visiting 2 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [9239/9800 units used]
+  601 new channels from 30 creators
+
+Checking 601 channels...
+  50/601 checked | qualified 10 | leads 236 | API units 9404
+  100/601 checked | qualified 15 | leads 238 | API units 9463
+  150/601 checked | qualified 23 | leads 241 | API units 9520
+  200/601 checked | qualified 32 | leads 242 | API units 9597
+  250/601 checked | qualified 39 | leads 242 | API units 9658
+  300/601 checked | qualified 45 | leads 242 | API units 9693
+  350/601 checked | qualified 46 | leads 242 | API units 9702
+  400/601 checked | qualified 50 | leads 243 | API units 9745
+  450/601 checked | qualified 54 | leads 245 | API units 9760
+  500/601 checked | qualified 58 | leads 245 | API units 9789
+  stopped early: today's unit budget is used up. Unchecked channels stay queued for the next run.
+
+Visiting 8 creator websites...
+
+============================================================
+Done in 40.9 min | this run: 98 searches, 9800 units | today: 98/98 searches, 9800/9800 units
+Channels qualified: 891 | rejected: 14962 | deep-scanned: 637
+New leads with email: 251 | new manual-check channels: 552
+In the 30-day window: 11736 leads, 15030 manual-check channels
+  -> /home/user/creator-lead-finder/output/leads_2026-12-01_0427.csv
+  -> /home/user/creator-lead-finder/output/manual_check_2026-12-01_0427.csv
+  -> /home/user/creator-lead-finder/output/all_leads.csv
+
+15030 channels wait for a manual reveal. Start the helper with:
+  python3 creator_leads.py --review
