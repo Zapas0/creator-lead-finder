@@ -1,0 +1,233 @@
+
+===== run started 2026-12-21 04:27 UTC =====
+Database: local leads.db is up to date with the state file
+Re-queued 1 channels left unfinished by an interrupted run.
+Deleted 248734 stored records older than 30 days.
+Niches: gaming, finance, tech, true_crime_mystery, education, self_improvement, fitness, food, travel, outdoors, cars, diy_home, creative, entertainment, sports, podcasts, beauty_fashion, pets
+Quota day 2026-12-20: already used 0/98 searches and 0/9800 units. This run may use 98 searches, 9800 units.
+
+Searching (98 searches)...
+  search   1: 'makeup tutorial' (medium, newest) -> 43/49 new | 43 new so far
+  search   2: 'makeup tutorial' (long, newest) -> 40/50 new | 83 new so far
+  search   3: 'skincare routine' (medium, newest) -> 43/45 new | 126 new so far
+  search   4: 'skincare routine' (long, newest) -> 26/32 new | 152 new so far
+  search   5: 'fashion haul' (medium, newest) -> 34/44 new | 186 new so far
+  search   6: 'fashion haul' (long, newest) -> 40/48 new | 226 new so far
+  search   7: 'hair tutorial' (medium, newest) -> 40/48 new | 266 new so far
+  search   8: 'hair tutorial' (long, newest) -> 37/48 new | 303 new so far
+  search   9: 'dog training' (medium, newest) -> 38/44 new | 341 new so far
+  search  10: 'dog training' (long, newest) -> 36/49 new | 377 new so far
+  search  11: 'cat vlog' (medium, newest) -> 37/47 new | 414 new so far
+  search  12: 'cat vlog' (long, newest) -> 30/38 new | 444 new so far
+  search  13: 'aquarium' (medium, newest) -> 37/49 new | 481 new so far
+  search  14: 'aquarium' (long, newest) -> 34/48 new | 515 new so far
+  search  15: 'reptiles' (medium, newest) -> 45/47 new | 560 new so far
+  search  16: 'reptiles' (long, newest) -> 36/45 new | 596 new so far
+  search  17: 'minecraft' (medium, before 2026-11-03) -> 24/41 new | 620 new so far
+  search  18: 'roblox' (medium, before 2026-11-02) -> 30/42 new | 650 new so far
+  search  19: 'fortnite' (medium, before 2026-11-01) -> 36/44 new | 686 new so far
+  search  20: 'gaming commentary' (medium, before 2026-09-19) -> 9/15 new | 695 new so far | walk finished
+  search  21: 'indie game review' (medium, before 2026-10-25) -> 38/42 new | 733 new so far
+  search  22: 'call of duty' (medium, before 2026-11-02) -> 38/48 new | 771 new so far
+  search  23: 'valorant' (medium, before 2026-11-01) -> 33/42 new | 804 new so far
+  search  24: 'gta' (medium, before 2026-11-01) -> 33/44 new | 837 new so far
+  search  25: 'pokemon' (medium, before 2026-11-02) -> 34/48 new | 871 new so far
+  search  26: 'horror game' (medium, before 2026-11-03) -> 33/49 new | 904 new so far
+  search  27: 'personal finance' (medium, before 2026-11-03) -> 31/44 new | 935 new so far
+  search  28: 'personal finance' (long, before 2026-11-01) -> 39/43 new | 974 new so far
+  search  29: 'investing for beginners' (long, before 2026-10-27) -> 25/46 new | 999 new so far
+  search  30: 'side hustle' (medium, before 2026-11-03) -> 39/46 new | 1038 new so far
+  search  31: 'side hustle' (long, before 2026-11-02) -> 48/50 new | 1086 new so far
+  search  32: 'make money online' (medium, before 2026-11-03) -> 35/45 new | 1121 new so far
+  search  33: 'small business tips' (medium, before 2026-11-02) -> 32/45 new | 1153 new so far
+  search  34: 'crypto' (medium, before 2026-11-03) -> 37/39 new | 1190 new so far
+  search  35: 'tech review' (medium, before 2026-10-31) -> 39/47 new | 1229 new so far
+  search  36: 'pc build' (medium, before 2026-11-03) -> 35/41 new | 1264 new so far
+  search  37: 'pc build' (long, before 2026-11-02) -> 39/44 new | 1303 new so far
+  search  38: 'ai tools' (long, before 2026-11-03) -> 28/44 new | 1331 new so far
+  search  39: 'productivity apps' (medium, before 2026-10-26) -> 43/49 new | 1374 new so far
+  search  40: 'true crime' (medium, before 2026-11-04) -> 36/46 new | 1410 new so far
+  search  41: 'true crime' (long, before 2026-10-31) -> 34/44 new | 1444 new so far
+  search  42: 'horror stories' (medium, before 2026-11-01) -> 39/46 new | 1483 new so far
+  search  43: 'unsolved mysteries' (medium, before 2026-11-03) -> 29/50 new | 1512 new so far
+  search  44: 'paranormal' (medium, before 2026-11-01) -> 33/44 new | 1545 new so far
+  search  45: 'history documentary' (medium, before 2026-11-04) -> 32/41 new | 1577 new so far
+  search  46: 'science explained' (medium, before 2026-11-03) -> 27/48 new | 1604 new so far
+  search  47: 'language learning' (medium, before 2026-11-03) -> 35/46 new | 1639 new so far
+  search  48: 'language learning' (long, before 2026-11-03) -> 24/42 new | 1663 new so far
+  search  49: 'geography facts' (medium, before 2026-11-02) -> 27/40 new | 1690 new so far
+  search  50: 'psychology' (long, before 2026-11-03) -> 34/49 new | 1724 new so far
+  search  51: 'self improvement' (medium, before 2026-11-03) -> 30/50 new | 1754 new so far
+  search  52: 'motivation' (long, before 2026-11-02) -> 32/42 new | 1786 new so far
+  search  53: 'study with me' (medium, before 2026-11-04) -> 33/50 new | 1819 new so far
+  search  54: 'minimalism' (medium, before 2026-11-01) -> 31/48 new | 1850 new so far
+  search  55: 'fitness workout' (medium, before 2026-11-03) -> 34/47 new | 1884 new so far
+  search  56: 'weight loss journey' (medium, before 2026-11-04) -> 28/41 new | 1912 new so far
+  search  57: 'cooking recipes' (medium, before 2026-11-02) -> 32/47 new | 1944 new so far
+  search  58: 'baking' (long, before 2026-11-02) -> 36/50 new | 1980 new so far
+  search  59: 'bbq' (medium, before 2026-11-04) -> 39/48 new | 2019 new so far
+  search  60: 'food review' (medium, before 2026-11-03) -> 33/42 new | 2052 new so far
+  search  61: 'budget travel' (medium, before 2026-11-04) -> 32/49 new | 2084 new so far
+  search  62: 'travel vlog' (medium, before 2026-11-05) -> 24/49 new | 2108 new so far
+  search  63: 'travel vlog' (long, before 2026-11-03) -> 25/46 new | 2133 new so far
+  search  64: 'van life' (medium, before 2026-11-03) -> 40/48 new | 2173 new so far
+  search  65: 'camping' (medium, before 2026-11-04) -> 27/48 new | 2200 new so far
+  search  66: 'hunting' (medium, before 2026-11-03) -> 27/48 new | 2227 new so far
+  search  67: 'car review' (medium, before 2026-11-02) -> 37/44 new | 2264 new so far
+  search  68: 'car restoration' (medium, before 2026-11-04) -> 27/40 new | 2291 new so far
+  search  69: 'car restoration' (long, before 2026-11-03) -> 36/46 new | 2327 new so far
+  search  70: 'car detailing' (medium, before 2026-11-02) -> 40/48 new | 2367 new so far
+  search  71: 'diy home renovation' (medium, before 2026-10-25) -> 42/47 new | 2409 new so far
+  search  72: 'woodworking' (medium, before 2026-11-03) -> 30/41 new | 2439 new so far
+  search  73: 'tiny house' (medium, before 2026-11-04) -> 32/43 new | 2471 new so far
+  search  74: 'drawing tutorial' (medium, before 2026-11-04) -> 23/36 new | 2494 new so far
+  search  75: 'drawing tutorial' (long, before 2026-11-04) -> 24/34 new | 2518 new so far
+  search  76: 'music production' (medium, before 2026-11-04) -> 29/45 new | 2547 new so far
+  search  77: 'photography tips' (medium, before 2026-11-01) -> 30/46 new | 2577 new so far
+  search  78: 'video editing tutorial' (medium, before 2026-11-03) -> 25/45 new | 2602 new so far
+  search  79: 'anime review' (medium, before 2026-11-03) -> 30/38 new | 2632 new so far
+  search  80: 'commentary drama' (medium, before 2026-10-14) -> 16/21 new | 2648 new so far | walk finished
+  search  81: 'reaction video' (medium, before 2026-11-02) -> 33/45 new | 2681 new so far
+  search  82: 'reaction video' (long, before 2026-11-03) -> 24/47 new | 2705 new so far
+  search  83: 'comedy sketch' (medium, before 2026-10-29) -> 30/44 new | 2735 new so far
+  search  84: 'comedy sketch' (long, before 2026-10-30) -> 27/43 new | 2762 new so far
+  search  85: 'nba analysis' (medium, before 2026-11-02) -> 31/32 new | 2793 new so far
+  search  86: 'golf tips' (medium, before 2026-10-30) -> 34/44 new | 2827 new so far
+  search  87: 'minecraft' (long, before 2026-11-02) -> 28/46 new | 2855 new so far
+  search  88: 'investing for beginners' (medium, before 2026-11-03) -> 21/41 new | 2876 new so far
+  search  89: 'ai tools' (medium, before 2026-11-04) -> 34/49 new | 2910 new so far
+  search  90: 'self improvement' (long, before 2026-11-03) -> 38/47 new | 2948 new so far
+  search  91: 'bodybuilding' (medium, before 2026-11-03) -> 39/46 new | 2987 new so far
+  search  92: 'bbq' (long, before 2026-11-04) -> 30/46 new | 3017 new so far
+  search  93: 'hiking' (medium, before 2026-11-04) -> 34/44 new | 3051 new so far
+  search  94: 'gardening' (medium, before 2026-11-03) -> 30/41 new | 3081 new so far
+  search  95: 'video editing tutorial' (long, before 2026-11-03) -> 24/49 new | 3105 new so far
+  search  96: 'movie review' (medium, before 2026-11-05) -> 32/39 new | 3137 new so far
+  search  97: 'real estate investing' (long, before 2026-11-03) -> 27/48 new | 3164 new so far
+  search  98: 'geography facts' (long, before 2026-11-01) -> 23/39 new | 3187 new so far
+  search stopped: today's search budget is used up
+  3187 of 4342 channels in the results were new (73%)
+  3187 new channels queued
+
+Checking 3188 channels...
+  50/3188 checked | qualified 9 | leads 2 | API units 43
+  100/3188 checked | qualified 14 | leads 5 | API units 72
+  150/3188 checked | qualified 28 | leads 11 | API units 121
+  200/3188 checked | qualified 52 | leads 18 | API units 230
+  250/3188 checked | qualified 72 | leads 23 | API units 331
+  300/3188 checked | qualified 86 | leads 27 | API units 408
+  350/3188 checked | qualified 108 | leads 28 | API units 549
+  400/3188 checked | qualified 126 | leads 30 | API units 658
+  450/3188 checked | qualified 146 | leads 34 | API units 769
+  500/3188 checked | qualified 167 | leads 36 | API units 890
+  550/3188 checked | qualified 181 | leads 38 | API units 977
+  600/3188 checked | qualified 197 | leads 40 | API units 1084
+  650/3188 checked | qualified 204 | leads 40 | API units 1109
+  700/3188 checked | qualified 211 | leads 41 | API units 1144
+  750/3188 checked | qualified 232 | leads 41 | API units 1259
+  800/3188 checked | qualified 249 | leads 41 | API units 1358
+  850/3188 checked | qualified 262 | leads 44 | API units 1421
+  900/3188 checked | qualified 278 | leads 45 | API units 1502
+  950/3188 checked | qualified 286 | leads 46 | API units 1547
+  1000/3188 checked | qualified 299 | leads 47 | API units 1628
+  1050/3188 checked | qualified 317 | leads 47 | API units 1727
+  1100/3188 checked | qualified 328 | leads 48 | API units 1786
+  1150/3188 checked | qualified 340 | leads 49 | API units 1841
+  1200/3188 checked | qualified 359 | leads 50 | API units 1958
+  1250/3188 checked | qualified 370 | leads 50 | API units 2003
+  1300/3188 checked | qualified 379 | leads 50 | API units 2050
+  1350/3188 checked | qualified 390 | leads 51 | API units 2125
+  1400/3188 checked | qualified 400 | leads 53 | API units 2166
+  1450/3188 checked | qualified 413 | leads 53 | API units 2231
+  1500/3188 checked | qualified 416 | leads 53 | API units 2254
+  1550/3188 checked | qualified 421 | leads 54 | API units 2279
+  1600/3188 checked | qualified 431 | leads 54 | API units 2318
+  1650/3188 checked | qualified 452 | leads 55 | API units 2459
+  1700/3188 checked | qualified 462 | leads 55 | API units 2530
+  1750/3188 checked | qualified 478 | leads 56 | API units 2623
+  1800/3188 checked | qualified 491 | leads 57 | API units 2680
+  1850/3188 checked | qualified 504 | leads 58 | API units 2749
+  1900/3188 checked | qualified 519 | leads 58 | API units 2830
+  1950/3188 checked | qualified 529 | leads 58 | API units 2905
+  2000/3188 checked | qualified 549 | leads 61 | API units 3008
+  2050/3188 checked | qualified 567 | leads 61 | API units 3089
+  2100/3188 checked | qualified 572 | leads 61 | API units 3126
+  2150/3188 checked | qualified 582 | leads 61 | API units 3175
+  2200/3188 checked | qualified 608 | leads 61 | API units 3320
+  2250/3188 checked | qualified 624 | leads 62 | API units 3409
+  2300/3188 checked | qualified 646 | leads 62 | API units 3536
+  2350/3188 checked | qualified 667 | leads 64 | API units 3665
+  2400/3188 checked | qualified 682 | leads 67 | API units 3744
+  2450/3188 checked | qualified 708 | leads 67 | API units 3905
+  2500/3188 checked | qualified 727 | leads 67 | API units 4010
+  2550/3188 checked | qualified 736 | leads 67 | API units 4087
+  2600/3188 checked | qualified 748 | leads 67 | API units 4160
+  2650/3188 checked | qualified 767 | leads 68 | API units 4269
+  2700/3188 checked | qualified 777 | leads 68 | API units 4330
+  2750/3188 checked | qualified 787 | leads 68 | API units 4397
+  2800/3188 checked | qualified 806 | leads 69 | API units 4504
+  2850/3188 checked | qualified 825 | leads 69 | API units 4637
+  2900/3188 checked | qualified 836 | leads 69 | API units 4690
+  2950/3188 checked | qualified 845 | leads 70 | API units 4739
+  3000/3188 checked | qualified 868 | leads 70 | API units 4892
+  3050/3188 checked | qualified 882 | leads 71 | API units 4981
+  3100/3188 checked | qualified 896 | leads 71 | API units 5060
+  3150/3188 checked | qualified 905 | leads 71 | API units 5123
+  3188/3188 checked | qualified 915 | leads 71 | API units 5188
+
+Visiting 172 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [5188/9800 units used]
+  338 new channels from 30 creators
+
+Checking 338 channels...
+  50/338 checked | qualified 5 | leads 77 | API units 5303
+  100/338 checked | qualified 9 | leads 77 | API units 5342
+  150/338 checked | qualified 13 | leads 79 | API units 5389
+  200/338 checked | qualified 14 | leads 80 | API units 5400
+  250/338 checked | qualified 14 | leads 80 | API units 5401
+  300/338 checked | qualified 14 | leads 80 | API units 5406
+  338/338 checked | qualified 14 | leads 80 | API units 5409
+
+Visiting 1 creator websites...
+
+Finding more channels in your niches without search (featured, followed, commenters)... [5409/9800 units used]
+  725 new channels from 30 creators
+
+Checking 725 channels...
+  50/725 checked | qualified 2 | leads 81 | API units 5510
+  100/725 checked | qualified 4 | leads 81 | API units 5523
+  150/725 checked | qualified 7 | leads 82 | API units 5540
+  200/725 checked | qualified 11 | leads 83 | API units 5571
+  250/725 checked | qualified 11 | leads 83 | API units 5572
+  300/725 checked | qualified 12 | leads 83 | API units 5581
+  350/725 checked | qualified 12 | leads 83 | API units 5604
+  400/725 checked | qualified 20 | leads 84 | API units 5683
+Traceback (most recent call last):
+  File "/home/user/creator-lead-finder/creator_leads.py", line 1756, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/user/creator-lead-finder/creator_leads.py", line 1720, in main
+    add_stats(enrich(api, con, cfg, suppressed, out))
+              ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/creator-lead-finder/creator_leads.py", line 1076, in enrich
+    sites += [(u, True) for u in guess_own_sites(
+                                 ~~~~~~~~~~~~~~~^
+        (ch.get("snippet") or {}).get("title", ""), activity["descriptions"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        cfg["skip_link_domains"]) if host_of(u) not in known]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/creator-lead-finder/creator_leads.py", line 421, in guess_own_sites
+    host = host_of(url if url.lower().startswith("http") else "https://" + url)
+  File "/home/user/creator-lead-finder/creator_leads.py", line 390, in host_of
+    host = (urllib.parse.urlparse(url).hostname or "").lower()
+            ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/urllib/parse.py", line 397, in urlparse
+    splitresult = urlsplit(url, scheme, allow_fragments)
+  File "/usr/local/lib/python3.13/urllib/parse.py", line 523, in urlsplit
+    _checknetloc(netloc)
+    ~~~~~~~~~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/parse.py", line 438, in _checknetloc
+    raise ValueError("netloc '" + netloc + "' contains invalid " +
+                     "characters under NFKC normalization")
+ValueError: netloc 'zenei.onlyhearts.co.jp｜配給：オンリー・ハーツ｜©Circle' contains invalid characters under NFKC normalization
