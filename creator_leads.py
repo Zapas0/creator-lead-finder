@@ -387,7 +387,10 @@ def cloudflare_emails(html):
 
 
 def host_of(url):
-    host = (urllib.parse.urlparse(url).hostname or "").lower()
+    try:
+        host = (urllib.parse.urlparse(url).hostname or "").lower()
+    except ValueError:   # malformed netloc (e.g. full-width characters after the domain)
+        return ""
     return host[4:] if host.startswith("www.") else host
 
 
@@ -942,6 +945,16 @@ def scan_website(sites, cfg):
     Returns [(email, page, same_domain, guessed)]."""
     robots, found = {}, []
     for url, guessed in sites:
+        try:
+            found += _scan_one_site(url, guessed, cfg, robots)
+        except ValueError:   # malformed URL: skip this site, keep the run going
+            continue
+    return found
+
+
+def _scan_one_site(url, guessed, cfg, robots):
+    found = []
+    if True:
         site_host = host_of(url)
         parsed = urllib.parse.urlparse(url)
         base = f"{parsed.scheme}://{parsed.netloc}"
